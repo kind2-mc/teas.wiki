@@ -21,7 +21,7 @@ make run args="-h"
 python src -h
 ```
 
-The description of the input format [is available here](#xml_description)
+The description of the input format [is available here](#xml_description).
 
 ## License
 
