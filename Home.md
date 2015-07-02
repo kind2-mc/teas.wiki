@@ -1,0 +1,30 @@
+# TestEAS
+
+A Test Execution and Analysis System in Python.
+
+## Usage
+
+To run:
+
+```bash
+# Using the Makefile:
+make run args="<arguments>"
+# Or directly with
+python src <arguments>
+```
+
+To print help for instance:
+
+```bash
+make run args="-h"
+# or
+python src -h
+```
+
+The description of the input format [is available here](#xml_description)
+
+## License
+
+TestEAS is released under the [Apache 2.0 license](apache license).
+
+[apache license]: https://github.com/kind2-mc/testeas/blob/dev/LICENSE (Apache 2.0 license)
