@@ -21,10 +21,11 @@ make run args="-h"
 python src -h
 ```
 
-The description of the input format [is available here](#xml_description).
+The description of the input format [is available here](xml description).
 
 ## License
 
 TestEAS is released under the [Apache 2.0 license](apache license).
 
 [apache license]: https://github.com/kind2-mc/testeas/blob/dev/LICENSE (Apache 2.0 license)
+[xml description]: https://github.com/kind2-mc/testeas/wiki/xml_description (Documentation of XML input)
