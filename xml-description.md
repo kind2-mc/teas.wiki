@@ -10,9 +10,9 @@ TestEAS expect several things in order to run test cases:
 
 In TestEAS a test run is specified by several, hierarchical `xml` files.
 
-## Top level
+## Test context
 
-The top level must specify the oracle(s) and the test class(es).
+The top level, called the **test context** must specify the oracle(s) and the test class(es).
 It can also contain binaries, although that's not mandatory.
 Binaries can be given in the command line.
 A *test class* is a family of tests and is used to separate unit from integration tests for instance.
